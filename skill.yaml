@@ -1,0 +1,5 @@
+name: "muse_zenn_github_publishing"
+title: "Publish Zenn articles through GitHub with Muse"
+description: "Muse only: use a least-privilege GitHub custom connection to push Zenn articles and images as drafts by default, verify the Zenn dashboard, and publish or schedule only after separate explicit approval for each article."
+category: "Work and knowledge"
+include_in_prompt: false
